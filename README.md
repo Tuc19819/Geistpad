@@ -8,6 +8,12 @@
 
 The GeistPad client code owned by Reggie Fisher is available under GNU GPL version 3. Third-party components retain their own licenses. The snapshot includes the Alpine package index and a collection script. The full upstream Alpine source archives and an end-to-end rebuild remain outstanding.
 
+## Ghostty terminal engine
+
+GeistPad 1.0 uses libghostty-vt 1.1.0 under the MIT license. Download these files in addition to the client ZIPs. The [release notes](https://github.com/Tuc19819/Geistpad/releases/tag/v1.0-source-20261219) explain how to verify and build the library.
+
+[Source](https://github.com/Tuc19819/Geistpad/releases/download/v1.0-source-20261219/libghostty-vt-1.1.0.tar.gz) · [Build dependencies](https://github.com/Tuc19819/Geistpad/releases/download/v1.0-source-20261219/libghostty-vt-1.1.0-deps.tar.gz) · [SHA-256 checksums](https://github.com/Tuc19819/Geistpad/releases/download/v1.0-source-20261219/Ghostty-SHA256SUMS.txt)
+
 ## Version 1.0 components
 
 - [Notices and licenses (ZIP)](https://quirely.ai/downloads/GeistPad-1.0-notices.zip)
